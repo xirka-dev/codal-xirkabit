@@ -1,5 +1,5 @@
 {
-    "device":"CIRCUIT_PLAYGROUND",
+    "device":"XIRKABIT",
     "processor":"SAMD21G18A",
     "architecture":"CORTEX_M0_PLUS",
     "toolchain":"ARM_GCC",
@@ -54,14 +54,14 @@
     "libraries":[
         {
             "name":"codal-core",
-            "url":"https://github.com/lancaster-university/codal-core",
-            "branch":"master",
+            "url":"https://github.com/xirka-dev/codal-core",
+            "branch":"xirkabit",
             "type":"git"
         },
         {
             "name":"codal-samd",
-            "url":"https://github.com/lancaster-university/codal-samd",
-            "branch":"master",
+            "url":"https://github.com/xirka-dev/codal-samd",
+            "branch":"xirkabit",
             "type":"git"
         }
     ]
